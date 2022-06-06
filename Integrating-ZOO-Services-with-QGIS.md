@@ -103,5 +103,5 @@ Final evaluation: November 2nd - November 28th | Final project evaluation
 </div><br /><!--EndFragment-->
 </body>
 </html>
-[Timeline as Gantt Chart](https://drive.google.com/file/d/1PTEk-hA_hyCA1bKKzsuiBz59WViws95N/view?usp=sharing)
+
 
