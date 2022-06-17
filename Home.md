@@ -4,7 +4,7 @@ This wiki logs the project 'Integrating ZOO-Services with QGIS' undertaken as pa
    <img src="images/GSoC2016Logo.jpg">
 </p>
 <p align="center">
-<img width="750" height="300" src="images/ZOO-Project-mini.png">
+<img width="300" height="300" src="images/ZOO-Project-mini.png">
 </p>
 <p align="center">
 <img src="images/qgis-logo_anita02-1145119432.png">
