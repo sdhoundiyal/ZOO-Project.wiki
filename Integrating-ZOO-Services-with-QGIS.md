@@ -123,7 +123,7 @@ To be added
 ## Community Bonding period (May 20th - June 12th)
 - [x] Request writing access to the OSGeo wiki, for editing all info related to my project.
 
-- [ ] Set up the development environment.
+- [X] Set up the development environment.
 
 - [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
 
