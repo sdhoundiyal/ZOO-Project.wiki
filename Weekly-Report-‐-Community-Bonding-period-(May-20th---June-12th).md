@@ -13,8 +13,6 @@
 
 - [x] Introduce myself and my project on OSGeo's SOC mailing list and the ZOO-Project's Slack.
 
-- [ ] Study the code-base for the QGIS processing framework.
-
 - [x] Create a public repository [GSoC-ZOO-Project](https://github.com/sdhoundiyal/GSoC_ZOO-Project) where all my works are reflected in the GSoC period.
 
 # Tasks for this week
