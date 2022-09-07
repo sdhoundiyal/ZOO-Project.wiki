@@ -13,5 +13,7 @@ Plan for next week:-
 Currently, I'm not blocked on anything.
 
 [1] https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/main/zoo-project/zoo-services/qgis/Vector%20operations/Applying_QGIS_algorithms.py
+
 [2] https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/main/zoo-project/zoo-services/qgis/Vector%20operations/affineTransform_description.txt
+
 [3] https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/main/zoo-project/zoo-services/qgis/Vector%20operations/centroid_description.txt
