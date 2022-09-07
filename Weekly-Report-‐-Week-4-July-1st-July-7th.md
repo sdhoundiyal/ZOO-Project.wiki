@@ -14,5 +14,6 @@ The task for next week:
 2. Investigate ways to access the remaining algorithms,
 
 [1] https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/main/zoo-project/zoo-services/qgis/setting_up_python/qgis_algorithm_detials.txt
+
 [2] https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/main/zoo-project/zoo-services/qgis/setting_up_python/qgis_algorithm_detials.txt
 
