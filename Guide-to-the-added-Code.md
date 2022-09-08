@@ -2,11 +2,12 @@
 
 ## This repository consists of two branches:
 
-1. ## The main branch
-
-2. ## The gsoc22 branch
+## 1. The main branch
 
 The main branch consists of all the code written during the summer. Much of it was written as learning exercises to familiarise myself with the Zoo-Project, docker, and QGIS python console.
+
+## 2. The gsoc22 branch
+
 
 The gsoc22 branch removes much of the redundant code and the aforementioned exercises (such as hello-world scripts). It reorganizes the files from the main branch into a more understandable structure. This page provides an overview of this structure and documentation on using this code.
 
