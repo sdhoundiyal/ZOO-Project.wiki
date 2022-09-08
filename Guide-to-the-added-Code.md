@@ -27,11 +27,19 @@ It primarily consists of five parts:
 
 The Zoo-project can be setup by following these steps:
 
-1. clone the Zoo-Project repository
+> 1.1. clone the Zoo-Project repository
 
 `git clone https://github.com/ZOO-Project/ZOO-Project.git`
 
 `cd ZOO-Project`
+
+> 1.2. Inside the ZOO-Project directory, replace the contents of the docker-compose.yml with [this code](https://gist.github.com/aryanxk02/1368534336640d163e8ead241c31125e)
+
+> 1.3. Now head to the docker directory and change the contents of the main.cfg file with the [this code](https://gist.github.com/aryanxk02/8290457778fdcd003210fd2273e97209)
+
+>1.4. Build the docker image
+
+`sudo docker compose`
 
 ### **2. Exporting the tools in the QGIS processing toolbox and making them accessible through Python using the files created in the previous step.**
 
