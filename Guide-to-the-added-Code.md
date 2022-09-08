@@ -1,6 +1,6 @@
 # **A guide for the code added during GSoC-22**
 
-## This repository consists of two branches:
+This repository consists of two branches:
 
 ## 1. The main branch
 
@@ -25,7 +25,11 @@ It primarily consists of five parts:
 
 ### **1. Installing the ZOO-Project and QGIS**
 
+The Zoo-project can be setup by following these steps:
 
+1. clone the Zoo-Project repository
+`git clone https://github.com/ZOO-Project/ZOO-Project.git
+cd ZOO-Project`
 
 ### **2. Exporting the tools in the QGIS processing toolbox and making them accessible through Python using the files created in the previous step.**
 
