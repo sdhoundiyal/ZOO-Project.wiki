@@ -98,7 +98,33 @@ RUN conda --version
 >3.4 get and run the bash scripts for installing the Zoo-Project and QGIS
 
 ```
+#create a directory where the files will be stored
 
+RUN mkdir -p /var/zooqgis
+
+#set the working directory
+
+WORKDIR /var/zooqgis
+
+#copy the python files to the working directory
+
+copy ./ /var/zooqgis
+
+#download numpy
+
+RUN conda install numpy
+
+#install pyqgis
+
+conda install -c conda-forge qgis
+
+#install ZOO-project
+
+RUN sudo bash install_ZOOProject.sh
+
+#install QGIS
+
+RUN sudo bash install_QGIS.sh
 ```
 
 ### **4. Documentation of the three services created during this project.**
