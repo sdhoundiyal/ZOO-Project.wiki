@@ -29,9 +29,8 @@ The Zoo-project can be setup by following these steps:
 
 > 1.1. clone the Zoo-Project repository
 
-`git clone https://github.com/ZOO-Project/ZOO-Project.git`
-
-`cd ZOO-Project`
+```git clone https://github.com/ZOO-Project/ZOO-Project.git
+cd ZOO-Project```
 
 > 1.2. Inside the ZOO-Project directory, replace the contents of the docker-compose.yml with [this code](https://gist.github.com/aryanxk02/1368534336640d163e8ead241c31125e)
 
@@ -77,7 +76,6 @@ This consists of the following steps;
 
 ```
 ENV PATH="/root/miniconda3/bin:${PATH}"
-
 ARG PATH="/root/miniconda3/bin:${PATH}"
 ```
 
@@ -86,15 +84,20 @@ ARG PATH="/root/miniconda3/bin:${PATH}"
 
 ```
 RUN apt-get update
-
 RUN apt-get install -y wget && rm -rf /var/lib/apt/lists/*
-
 RUN wget \
+RUN wget \
+    https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh \
+    && mkdir /root/.conda \
+    && bash Miniconda3-latest-Linux-x86_64.sh -b \
+    && rm -f Miniconda3-latest-Linux-x86_64.sh 
+RUN conda --version
+```
+>3.4 get and run the bash scripts for installing the Zoo-Project and QGIS
 
 ```
 
-
-
+```
 
 ### **4. Documentation of the three services created during this project.**
 
