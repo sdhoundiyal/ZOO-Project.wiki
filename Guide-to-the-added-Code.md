@@ -41,6 +41,8 @@ The Zoo-project can be setup by following these steps:
 
 `sudo docker compose`
 
+>1.5 The instance of the ZOO-project can then be accessed at `localhost`
+
 ### **2. Exporting the tools in the QGIS processing toolbox and making them accessible through Python using the files created in the previous step.**
 
 ### **3. Automating these steps through a bash script and creating a docker image for these steps.**
