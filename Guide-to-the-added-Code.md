@@ -23,3 +23,12 @@ It primarily consists of five parts:
 
 5. Documentation of the services partially implemented during this GSoC as well as descriptions of additional services which maybe implemented in the future.
 
+### 1. Installing the ZOO-Project and QGIS
+
+### 2. Exporting the tools in the QGIS processing toolbox and making them accessible through Python using the files created in the previous step.
+
+### 3. Automating these steps through a bash script and creating a docker image for these steps.
+
+### 4. Documentation of the three services created during this project.
+
+### 5. Documentation of the services partially implemented during this GSoC as well as descriptions of additional services which maybe implemented in the future.
