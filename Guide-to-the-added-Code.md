@@ -129,8 +129,22 @@ The function implementing the affine transform is [linked here](https://github.c
 
 In addition to the services listed above, the following four services were also implemented:
 
-> 5.1 Kernel density estimation: [Details here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/PartiallyImplementedServices/KDE)
+> 5.1.1 Kernel density estimation: [Details here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/PartiallyImplementedServices/KDE)
 
-> 5.2 Sampling Points inside polygons: [Details here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/PartiallyImplementedServices/PointSampling)
+> 5.1.2 Sampling Points inside polygons: [Details here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/PartiallyImplementedServices/PointSampling)
 
-> 5.3 Randorm selection of features: [Details here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/PartiallyImplementedServices/RandomSelection)
+> 5.1.3 Randorm selection of features: [Details here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/PartiallyImplementedServices/RandomSelection)
+
+Additionally, details for five services were also compiled. These are;
+
+> 5.2.1 IDW interpolation. [Details Here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/AdditionalDescriptions/IDW_description.txt). 
+
+> 5.2.2 Triangular Irregular Network (TIN). [Details Here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/AdditionalDescriptions/IDW_description.txt).
+
+> 5.2.3 Contour To Polygon. [Details Here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/AdditionalDescriptions/contourPloygons_description.txt).
+
+> 5.2.4 KNN based Concave Hull. [Details Here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/AdditionalDescriptions/knnConcaveHull_description.txt).
+
+> 5.2.5 Statistics by category. [Details Here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/AdditionalDescriptions/statisticsByCategory_description.txt).
+
+These descriptions were compiled using [this python script](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/AdditionalDescriptions/generate_descriptions.py).
