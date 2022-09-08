@@ -43,9 +43,23 @@ The Zoo-project can be setup by following these steps:
 
 >1.5 The instance of the ZOO-project can then be accessed at `localhost`
 
+Steps 1.2 and 1.3 are required if there is another application already using port 8888. [This bash file](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/install_ZOOProject.bash) consists of the other commands and can be implemented to install the Zoo-Project and build the image
+
+QGIS can be installed using the apt-get command. Perform the following steps:
+
+>1.6 Update the list of apt packages
+
+`sudo apt-get update`
+
+>1.7 install QGIS along with matplotlib and scipy
+
+`sudo apt-get install qgis python-matplotlib python-scipy`
+
+[This bash file](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/install_QGIS.bash) consists of both commands and can be run instead.
+
 ### **2. Exporting the tools in the QGIS processing toolbox and making them accessible through Python using the files created in the previous step.**
 
-Accessing the QGIS processing toolbox requires that the paths for these tools be saved so they can be accessed without the QGIS GUI. This is achieved by running [this code]() in the QGIS python console
+Accessing the QGIS processing toolbox requires that the paths for these tools be saved so they can be accessed without the QGIS GUI. This is achieved by running [this code](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/setting_up_operations/export_qgis_algorithms.py) in the QGIS python console
 
 ### **3. Automating these steps through a bash script and creating a docker image for these steps.**
 
