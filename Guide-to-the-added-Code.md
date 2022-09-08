@@ -29,8 +29,10 @@ The Zoo-project can be setup by following these steps:
 
 > 1.1. clone the Zoo-Project repository
 
-```git clone https://github.com/ZOO-Project/ZOO-Project.git
-cd ZOO-Project```
+```
+git clone https://github.com/ZOO-Project/ZOO-Project.git
+cd ZOO-Project
+```
 
 > 1.2. Inside the ZOO-Project directory, replace the contents of the docker-compose.yml with [this code](https://gist.github.com/aryanxk02/1368534336640d163e8ead241c31125e)
 
