@@ -107,6 +107,23 @@ RUN sudo bash install_ZOOProject.sh
 RUN sudo bash install_QGIS.sh
 ```
 
+These commands are compiled into [this docker file](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis/dockerAndFiles)
+
 ### **4. Documentation of the three services created during this project.**
 
+Three services were implemented as a part of this GSOC:
+
+> 4.1. Affine Transform
+
+The function implementing the affine transform is [linked here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/AffineTransform/affineTransform.py). The config file for this service is [linked here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/AffineTransform/ApplyAffineTransform.zcfg). The detailed description of the QGIS function is [given here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/AffineTransform/affineTransform_description.txt)
+
+> 4.2. Centroid of Polygons
+
+The function implementing estimates the centroids for polygons in a layer is [linked here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/PolygonCentroids/calculateCentroids.py). The config file for this service is [linked here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/PolygonCentroids/centroids.zcfg). The detailed description of the QGIS function is [given here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/PolygonCentroids/centroid_description.txt)
+
+> 4.3. Topological Coloring
+
+The function implementing the affine transform is [linked here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/polygonColoring.py). The config file for this service is [linked here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/colouring.zcfg). The detailed description of the QGIS function is [given here](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/topologicalColoring_description.txt)
+
 ### **5. Documentation of the services partially implemented during this GSoC as well as descriptions of additional services which may be implemented in the future.**
+
