@@ -28,7 +28,9 @@ It primarily consists of five parts:
 The Zoo-project can be setup by following these steps:
 
 1. clone the Zoo-Project repository
+
 `git clone https://github.com/ZOO-Project/ZOO-Project.git
+
 cd ZOO-Project`
 
 ### **2. Exporting the tools in the QGIS processing toolbox and making them accessible through Python using the files created in the previous step.**
