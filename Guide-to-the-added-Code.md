@@ -59,9 +59,42 @@ QGIS can be installed using the apt-get command. Perform the following steps:
 
 ### **2. Exporting the tools in the QGIS processing toolbox and making them accessible through Python using the files created in the previous step.**
 
-Accessing the QGIS processing toolbox requires that the paths for these tools be saved so they can be accessed without the QGIS GUI. This is achieved by running [this code](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/setting_up_operations/export_qgis_algorithms.py) in the QGIS python console
+>2.1 Accessing the QGIS processing toolbox requires that the paths for these tools be saved so they can be accessed without the QGIS GUI. This is achieved by running [this code](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/setting_up_operations/export_qgis_algorithms.py) in the QGIS python console.
+
+>2.2 The tools exported from QGIS can be imported into QGIS by running [this script](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/setting_up_operations/importing_qgis_algorithms.py) in a python file where these functions are needed. 
 
 ### **3. Automating these steps through a bash script and creating a docker image for these steps.**
+
+The two bash scripts mentioned in the previous step are used to automate the process and are repurposed when a docker image is created.
+
+This consists of the following steps;
+
+>3.1 get the ubuntu base image
+
+`FROM ubuntu:18.04`
+
+>3.2 set the paths for using miniconda
+
+```
+ENV PATH="/root/miniconda3/bin:${PATH}"
+
+ARG PATH="/root/miniconda3/bin:${PATH}"
+```
+
+
+>3.3 install miniconda
+
+```
+RUN apt-get update
+
+RUN apt-get install -y wget && rm -rf /var/lib/apt/lists/*
+
+RUN wget \
+
+```
+
+
+
 
 ### **4. Documentation of the three services created during this project.**
 
