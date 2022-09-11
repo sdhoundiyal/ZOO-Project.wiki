@@ -58,3 +58,19 @@ GRASS(Geographic Resources Analysis Support System) GIS is a  C++ based platform
 
 The OrfeoToolbox is a collection of tools for processing remote sensing data. Use-cases include ortho-rectification, pan-sharpening, classification, SAR processing. Similar to GRASS GIS, Orfeo Toolbox Applications can be used as ZOO-Services without any modification using the Orfeo Toolbox support. Documentation for the Orfeo Toolbox applications can be found [here](https://www.orfeo-toolbox.org/CookBook/Applications.html).
 
+<p align="center">
+   <img src="images/ZOO-Project after GSoC.png">
+</p>
+
+## Additions made to the ZOO-Project during GSOC:
+
+During this GSoC, the ZOO-services were expanded to include those based on QGIS. This was done by developing a bridge connecting the QGIS processing toolbox to the ZOO-Project. Three services: affine transforms, estimating centroids of geometries, and topological colouring, were added to the ZOO-Services.
+Additional services were partially implemented:
+Kernel density estimation.
+Sampling Points inside polygons.
+Random selection of features.
+
+
+<p align="center">
+   <img src="images/ZOO-Project before GSoC.png">
+</p>
