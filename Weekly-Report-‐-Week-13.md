@@ -17,5 +17,7 @@ Tasks completed during the past week:-
 [4 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/TopologicalColoring.py](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/TopologicalColoring.py)
 
 [5 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis)
+
 [6 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis)
+
 [7 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/wiki/Guide-to-the-added-Code](https://github.com/sdhoundiyal/GSoC_ZOO-Project/wiki/Guide-to-the-added-Code)
