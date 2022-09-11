@@ -74,6 +74,7 @@ Additional services were partially implemented
 3.3. Random selection of features.
 
 
+
 <p align="center">
    <img src="images/ZOO-Project after GSoC.png">
 </p>
@@ -92,4 +93,6 @@ Two tasks were undertaken but could not be completed during this time period. Th
 
 4.2 Removing the need for manual intervention during setup:- Currently, connecting the QGIS processing toolbox to the ZOO-project requires the user to execute a script in the QGIS python console. This process could not be automated during the summer.
 
+## 5. Further details
 
+Further details on how to setup the environment and a guide to the code written during the GSOC can be found at [this wiki page](https://github.com/sdhoundiyal/GSoC_ZOO-Project/wiki/Guide-to-the-added-Code)
