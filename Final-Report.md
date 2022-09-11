@@ -78,3 +78,18 @@ Additional services were partially implemented
    <img src="images/ZOO-Project after GSoC.png">
 </p>
 
+Outputs of three implemented services for the Indian state of Uttar Pradesh. The input (green), centroids of the districts (black circles with dots), affine transformed boundaries (red), and topologically colouring (below) are shown in the following figure.
+
+<p align="center">
+   <img src="images/outputs.png">
+</p>
+
+## 4. Work still to be done
+
+Two tasks were undertaken but could not be completed during this time period. These are:
+
+4.1 An example web page for the services added during the GSoC:- Each of the existing set of Zoo-services has a sample web page containing examples of the ZOO-services. One of the goals of this GSoC was to implement a similar example for QGIS-based services. However, this could not be finished in time.
+
+4.2 Removing the need for manual intervention during setup:- Currently, connecting the QGIS processing toolbox to the ZOO-project requires the user to execute a script in the QGIS python console. This process could not be automated during the summer.
+
+
