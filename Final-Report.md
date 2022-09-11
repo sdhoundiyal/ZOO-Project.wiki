@@ -62,15 +62,20 @@ The OrfeoToolbox is a collection of tools for processing remote sensing data. Us
    <img src="images/ZOO-Project before GSoC.png">
 </p>
 
-## Additions made to the ZOO-Project during GSOC:
+## Additions made to the ZOO-Project during GSOC
 
 During this GSoC, the ZOO-services were expanded to include those based on QGIS. This was done by developing a bridge connecting the QGIS processing toolbox to the ZOO-Project. Three services: affine transforms, estimating centroids of geometries, and topological colouring, were added to the ZOO-Services.
+
 Additional services were partially implemented:
-Kernel density estimation.
-Sampling Points inside polygons.
-Random selection of features.
+
+1. Kernel density estimation.
+
+2. Sampling Points inside polygons.
+
+3. Random selection of features.
 
 
 <p align="center">
    <img src="images/ZOO-Project after GSoC.png">
 </p>
+
