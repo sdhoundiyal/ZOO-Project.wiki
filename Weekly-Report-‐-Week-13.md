@@ -8,16 +8,16 @@ Tasks completed during the past week:-
     
 4. A draft for the final report[7] of the GSoC was written. I request the community for comments on the report.
 
-[1 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis)
+[1] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis)
 
-[2 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/AffineTransform/ApplyAffineTransform.py](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/AffineTransform/ApplyAffineTransform.py)
+[2] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/AffineTransform/ApplyAffineTransform.py](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/AffineTransform/ApplyAffineTransform.py)
 
-[3 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-servic[…]erations/WorkingServices/PolygonCentroids/calculateCentroids.py](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/PolygonCentroids/calculateCentroids.py)
+[3] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-servic[…]erations/WorkingServices/PolygonCentroids/calculateCentroids.py](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/PolygonCentroids/calculateCentroids.py)
 
-[4 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/TopologicalColoring.py](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/TopologicalColoring.py)
+[4] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/TopologicalColoring.py](https://github.com/sdhoundiyal/GSoC_ZOO-Project/blob/gsoc22/zoo-project/zoo-services/qgis/QGIS_operations/WorkingServices/TopologicalColoring/TopologicalColoring.py)
 
-[5 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis)
+[5] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis)
 
-[6 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis)
+[6] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis](https://github.com/sdhoundiyal/GSoC_ZOO-Project/tree/gsoc22/zoo-project/zoo-services/qgis)
 
-[7 ] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/wiki/Guide-to-the-added-Code](https://github.com/sdhoundiyal/GSoC_ZOO-Project/wiki/Guide-to-the-added-Code)
+[7] [https://github.com/sdhoundiyal/GSoC_ZOO-Project/wiki/Guide-to-the-added-Code](https://github.com/sdhoundiyal/GSoC_ZOO-Project/wiki/Guide-to-the-added-Code)
